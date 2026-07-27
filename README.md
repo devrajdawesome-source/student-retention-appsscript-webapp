@@ -3,7 +3,7 @@
 A lightweight, full-stack operational workflow application built on top of **Google Apps Script** using **Google Sheets as a serverless database**. 
 
 This system replaces raw sheet editing with a clean web interface, ensuring data hygiene, concurrency safety, immutable audit logs, and role-based access control (RBAC).
-
+https://script.google.com/macros/s/AKfycbwrLNe4WZe692ZsuqL49Z2W5uPGCaiRM3gCkEA9WEthpqS3GnvdQJo-CPHwcz1TmWPxZw/exec
 ---
 
 ## 📸 Key Features & Architecture
